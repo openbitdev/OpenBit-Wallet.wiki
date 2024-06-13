@@ -74,7 +74,7 @@ Simply provide the method name and any necessary parameters. For example, use `g
 ```
 
 ##### Example Request
-  `const accounts = await window.OpenBitProvider.request("signPsbt", {
+  `const result = await window.OpenBitProvider.request("signPsbt", {
           psbt,
           signInputs,
           broadcast,
