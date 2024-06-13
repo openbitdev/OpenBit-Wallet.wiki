@@ -12,7 +12,7 @@ Simply provide the method name and any necessary parameters. For example, use `g
 
 ### Methods
 
-#### `getAddresses`
+### `getAddresses`
  Your application can use the getAddresses method to request a connection to the OpenBit wallet, prompting users to share their Bitcoin addresses.`
 ##### Parameters: None
 
@@ -38,7 +38,7 @@ Simply provide the method name and any necessary parameters. For example, use `g
 ]
 ```
 
-#### `signMessage`
+### `signMessage`
  You can request your user to sign a message with their OpenBit's Bitcoin addresses, by invoking the signMessage method.
 ##### Parameters: 
 ```typescript
@@ -62,7 +62,7 @@ Simply provide the method name and any necessary parameters. For example, use `g
     "address": "tb1qpm2duck3g53gj7lms30numwefgj39g6wvw6m48" // a string representing the address used for signing
 }
 ```
-#### `signPsbt`
+### `signPsbt`
  Request the signature and broadcast of a Partially Signed Bitcoin Transaction (PSBT).
 ##### Parameters: 
 ```typescript
