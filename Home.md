@@ -84,7 +84,9 @@ Simply provide the method name and any necessary parameters. For example, use `g
 
 ```typescript
 {
-    "psbt": "70736274ff010071020000000...555d7cc9000000",
-    "txid": "0200000000010191b2c...d7cc900000000"
+    "psbt": "70736274ff010071020000000...555d7cc9000000", //The hex encoded signed PSBT 
+    "txid": "0200000000010191b2c...d7cc900000000" // The transaction id as a hex-encoded string. This is only returned if the transaction was 
+                                                 // broadcasted.
+
 }
 ```
