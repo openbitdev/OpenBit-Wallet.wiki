@@ -25,10 +25,11 @@
                   'Not found address or payload to sign', 
                   'Invalid bitcoin address',
                   'You have rescinded allowance for this account in wallet' ,
-                  'Unable to find account',
-                  'Not found signature',
-                  'Psbt to be signed must be hex-encoded',
-                  'Please connect to Wallet to try this request'
+                  'Unable to find account', // Account not found in OpenBit Wallet.
+                  'Not found signature', 
+                  'Psbt to be signed must be hex-encoded', // When performing signPsbt, the transaction's psbt must be provided in hexadecimal format.
+                  'Please connect to Wallet to try this request' // The account making the request must be in the list of accounts allowed to connect 
+                                                                 // between OpenBit and your Dapp.
             ]
     code: -32602
   },
