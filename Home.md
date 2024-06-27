@@ -115,6 +115,14 @@ Simply provide the method name and any necessary parameters. For example, use `g
     account: string, //A string representing the address to use to sign the message
     broadcast: boolean // Whether to broadcast upon signing (default false)
  }
+
+ enum SignatureHash {
+    DEFAULT = 0,
+    ALL = 1,
+    NONE = 2,
+    SINGLE = 3,
+    ANYONECANPAY = 128
+ }
 ```
 ##### Response: 
 ```typescript
