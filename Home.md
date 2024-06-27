@@ -128,11 +128,11 @@ Simply provide the method name and any necessary parameters. For example, use `g
 ##### Example Request
   ```typescript
     const result = await window.OpenBitProvider.request("signPsbt", {
-                "psbt": "7073627...12a34e000000",
-                "signAtIndex": [0],
-                "account": "tb1qpm2duck3g53gj7lm...fgj39g6wvw6m48",
-                "network": "testnet",
-                "broadcast": false
+                psbt: "7073627...12a34e000000",
+                signAtIndex: [0],
+                account: "tb1qpm2duck3g53gj7lm...fgj39g6wvw6m48",
+                network: "testnet",
+                broadcast: false
   });
 ```   
 
