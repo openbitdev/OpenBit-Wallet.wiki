@@ -29,7 +29,7 @@ Simply provide the method name and any necessary parameters. For example, use `g
 
        tweakedPublicKey: string,
 
-       type: "p2tr" | "p2sh" | "unknow" // The address’s format,
+       type: "p2tr" | "p2wpkh" | "unknow" // The address’s format,
                                                  //  if the address type returned is 'unknown,' it means the address type is not yet supported by 
                                                  // OpenBit.
    },
