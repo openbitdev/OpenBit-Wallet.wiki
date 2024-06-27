@@ -144,3 +144,4 @@ Simply provide the method name and any necessary parameters. For example, use `g
     txid: "0200000000010191b2c...d7cc900000000" 
 }
 ```
+### `sendTransfer` (Coming soon)
