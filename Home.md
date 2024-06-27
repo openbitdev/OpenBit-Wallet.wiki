@@ -95,10 +95,11 @@ Simply provide the method name and any necessary parameters. For example, use `g
 ```typescript
  {
     psbt: string, //Hex of PSBT payload for signing
-    signInputs: Record<string, number[]>, // An object with <string, number[]> properties describing:
-                                          // string: the address to use to sign the input(s)
-                                          // number[]: the index(es) of the input(s) to sign
-    broadcast: boolean // Whether to broadcast upon signing (default false)
+    allowedSighash ?: SignatureHash[], //Sighash types allowed for signing and finalizing inputs (defaults to type ALL)
+    signAtIndex :  number | number[], //Input index(es) that should be signed (defaults to sign all inputs)
+    network: string, // Network for signing: mainnet, testnet
+    account: string, // A string representing the address to use to sign the psbt
+    broadcast?: boolean // Whether to broadcast upon signing (default false)
  }
 ```
 ##### Response: 
@@ -113,12 +114,12 @@ Simply provide the method name and any necessary parameters. For example, use `g
 ##### Example Request
   ```typescript
     const result = await window.OpenBitProvider.request("signPsbt", {
-       psbt: "0x70736274ff010071020000000191b2cd...a34e000000",
-       signInputs: {
-                      "tb1qpm2duck....6wvw6m48": [0]
-                   },
-       broadcast: false
-  });
+                "psbt": "7073627...12a34e000000",
+                "signAtIndex": [0],
+                "account": "tb1qpm2duck3g53gj7lm...fgj39g6wvw6m48",
+                "network": "testnet",
+                "broadcast": false
+});
 ```   
 
 ##### Example Response
