@@ -110,7 +110,7 @@ Simply provide the method name and any necessary parameters. For example, use `g
  {
     psbt: string, //Hex of PSBT payload for signing
     allowedSighash ?: SignatureHash[], //Sighash types allowed for signing and finalizing inputs (defaults to type ALL)
-    signAtIndex : number | number[], // Input index(es) that should be signed (defaults to sign all inputs)
+    signAtIndex ?: number | number[], // Input index(es) that should be signed (defaults to sign all inputs)
     network : string, // Network for signing: mainnet, testnet,
     account: string, //A string representing the address to use to sign the message
     broadcast ?: boolean // Whether to broadcast upon signing (default false)
