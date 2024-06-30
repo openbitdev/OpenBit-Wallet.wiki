@@ -141,7 +141,49 @@ Simply provide the method name and any necessary parameters. For example, use `g
 ```typescript
 {
     psbt: "70736274ff010071020000000...555d7cc9000000", 
-    txid: "0200000000010191b2c...d7cc900000000" 
+    txid: "0201acfcffe78dcf2...3e6006f675284beb0" 
 }
 ```
-### `sendTransfer` (Coming soon)
+### `sendTransfer` 
+
+##### Parameters: 
+```typescript
+ {
+    account: string, // Address of account to send
+    network: string, // Network for send: mainnet or testnet
+    recipients: RecipientsParam[] // Array of amounts to transfer by recipient address
+ }
+
+
+interface RecipientParams {
+    address: string, // A string representing the recipient's address          
+    amount: string //  string representing the amount of Bitcoin to send, denominated in satoshis (Bitcoin base unit)
+}
+
+```
+##### Response: 
+```typescript
+   //The request will return a string that is the transaction ID as a hex-encoded string.
+```
+
+##### Example Request
+  ```typescript
+ const result = await window.OpenBitProvider.request("sendTransfer", {
+            account:   "tb1qpm2duck3g....fgj39g6wvw6m48",
+          
+            recipients: [
+              {
+                address: "tb1qw5k3jylesv....wyw0hzewats8j3,
+                amount: "10000",
+              },
+            ],
+            network: "testnet",
+          });
+```   
+
+##### Example Response
+
+```typescript
+     console.log(result)
+     //"0201acfcffe78dcf2...3e6006f675284beb0" 
+```
